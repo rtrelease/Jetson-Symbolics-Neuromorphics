@@ -48,7 +48,7 @@
 
 ### Computational Synesthesia
 
- - [Computational Synesthesia According to LLM](https://github.com/rtrelease/Spark-Symbolics-Neuromorphics/blob/main/ComputationalSynesthesiaThor.md)
+ - [Computational Synesthesia According to LLM](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/ComputationalSynesthesiaThor.md)
 
 ### MedGemma and Clinical Information - Peritoneal Dialysis
 
