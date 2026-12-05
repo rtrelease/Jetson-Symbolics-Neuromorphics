@@ -46,7 +46,7 @@
  38. [**Assessing Ollama Functional Knowledge**](https://github.com/rtrelease/RapidEyeTechnology/blob/master/Ollama101.md) **in Its Most Capable Coder LLMs**
  39. [***Neurosymbolics 0 -***](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/NeuroSymbolics0.md) **Analyzing and Transforming Symbolic Applications with Large Language Models**
  40. [**What 7920's GPT-OSS has to say about being**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/GPT-OSS-7920-chat-📜WhatisanAmanuensis%3F3.md) **an AI Lab amanuensis**
- 41. [**Conversations with Thor:**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/ThorConversations0.md) **Exploring Autonomous Machine Inference and Reasoning Behaviors**
+ 41. [***Conversations with Thor:***](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/ThorConversations0.md) **Exploring Autonomous Machine Inference and Reasoning Behaviors**
  42. [**Also Sprach Orin:**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/AlsoSprachtOrin.md) **Exploring Neuromorphic and Hybrid Computing Models**
  43. [**AI Anthropomorphism**](https://en.wikipedia.org/wiki/AI_anthropomorphism) - [***21st Century Social Engineering for Leveraging the Turing Test and Commercial Faith in LLMs***](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/AI-anthropomorphism.md)
  44. [**The Commercial Race for the Soul of Scholarly AI Research:**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/MonkeysParrotsMechTurks.md) **Infinite Monkeys, Probabilistic Parrots, and Mechanical Turks**
