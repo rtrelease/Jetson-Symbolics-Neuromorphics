@@ -109,5 +109,9 @@
 </p>
 
 <p align="center">
+<img src="https://github.com/user-attachments/assets/a1caaf97-e570-423b-b183-a56dca268430" width=30% height=30% />
+</p>
+
+<p align="center">
 <a href="https://github.com/rtrelease/Jetson-Symbolics/blob/main/PotatoHeadAILibrary.md">Mr Potato Head's AI library</a>
 </p>
