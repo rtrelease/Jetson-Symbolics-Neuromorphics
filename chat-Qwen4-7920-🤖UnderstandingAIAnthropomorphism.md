@@ -49,6 +49,7 @@ What is AI anthropomorphism?
 > 
 > Let me write it.
 </details>
+
 **AI anthropomorphism** is the tendency to attribute human-like qualities — intentions, emotions, consciousness, understanding, agency — to artificial systems. It can be a useful design principle, a cognitive error, or both at once, depending on the context.
 
 ## Why it happens
