@@ -63,7 +63,7 @@
  57. [**Talkie Toaster vs Bonsai-2:27b vLLM**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/TalkieToaster.md) - a retro future *rip*ple from Red Dwarf
  58. [**AI Goes Mainstream**](https://ai100.stanford.edu/sites/g/files/sbiybj36086/files/media/file/ai100_report_2026.pdf) - Stanford One Hundred Year Study on Artificial Intelligence, 2026 Report
  59. **Multimodal Agents on the Physical Edge -** Thor Does Sound and Vision
- 60. [**If AI is so good, why is no one using it?**](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) "It's [complicated](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf)" (Huang, 2026)
+ 60. [**If AI is so good, why is no one using it?**](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) - "It's [complicated](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf)" (Huang, 2026)
  61. [**Neurosymbolic LLM Probe Development**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/LLM-Probe-Neurosymbolic.md)
  62. [**Edge Computer Visions 1:**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/ComputerVisions1.md) Emergent infinity tunnels and other physical computing phenomena
  63. [**AGX Orin Dev Kit A/V Exoskeleton:**](https://github.com/rtrelease/Jetson-Symbolics/blob/main/OrinExoSkel.md) Supporting sound and vision
