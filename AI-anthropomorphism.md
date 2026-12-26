@@ -13,7 +13,7 @@
 
 
 ### AI Anthropomorphism According to LLMs
- - [Qwen4]()
+ - [Qwen4](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/chat-Qwen4-7920-%F0%9F%A4%96UnderstandingAIAnthropomorphism.md)
  
  - [Muse-glimmer:30b](https://github.com/rtrelease/RapidEyeTechnology/blob/master/chat-Muse-glimmer-7920-%F0%9F%A4%96UnderstandingAIAnthropomorphism3.md)
 
