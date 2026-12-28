@@ -13,4 +13,4 @@
 
 ### Reversing the AI Centaur
 
-[More Doctorow - Surviving AI](https://rec.ericnotabot.com/books/2026/reverse-centaurs-guide-to-life-after-ai.pdf)
+[More Doctorow - Surviving AI](https://aiedusimplified.substack.com/p/the-reverse-centaurs-guide-to-life)
