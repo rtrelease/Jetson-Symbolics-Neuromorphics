@@ -30,7 +30,7 @@
  22. **[Cognitive modeling with ACT-R](https://link.springer.com/content/pdf/10.1007/978-3-030-31846-8.pdf) - [More Python resources for neurosymbolics on Jetson](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/PyACTR0.md)**
  23.  **MatLab revisited: From DNN building to [*DynaSym*](https://www.frontiersin.org/articles/10.3389/fninf.2018.00010/full) and [Octave](https://www.octave.org/), neuromorphic modeling, analog data acquisition, and signal processing**
  24. **[Jetson Generative AI Lab](https://www.jetson-ai-lab.com/tutorial_stable-diffusion.html) container [debut on AGX Orin 64](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/JetsonGenAILab.md): *Stable Diffusion, LLaVA, LLaMa2***
- 25. [***Chats with*** **Doctor Anatomy**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/DoctorAnatomy.md) ***- Core anatomical knowledge in an open source large language model*** [Computational Anatomy]()
+ 25. [***Chats with*** **Doctor Anatomy**](https://github.com/rtrelease/Jetson-Symbolics-Neuromorphics/blob/main/DoctorAnatomy.md) *** - Core anatomical knowledge in an open source large language model*** - [Computational Anatomy](https://github.com/rtrelease/Computational-Anatomy)
  26. *Reevaluating Python-based DNN and neuromorphic simulations with* [*Nengo*](https://github.com/nengo/nengo)
  27. *Yale **Neuron** -* Building neuromorphic simulations with Python on AGX Orin DK
  28. **Application Note:** Analog/Hybrid Physical Computing Approaches to Neuromorphic Cortical Microcircuit Modeling
